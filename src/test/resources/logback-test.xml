@@ -1,0 +1,6 @@
+<configuration>
+  <appender name="CONSOLA" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder><pattern>%level %msg%n</pattern></encoder>
+  </appender>
+  <root level="ERROR"><appender-ref ref="CONSOLA"/></root>
+</configuration>
